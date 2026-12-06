@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Bharat%20Goswami&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%E2%80%A2%20Data%20Science%20Enthusiast%20%E2%80%A2%20Python%20Programmer&descAlignY=60&descSize=20" width="100%" alt="Bharat Goswami banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Bharat%20Goswami&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20Developer%20%E2%80%A2%20Data%20Science%20Enthusiast%20%E2%80%A2%20Python%20Programmer&descAlignY=58&descSize=20" width="100%" alt="Bharat Goswami banner"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bharatgoswami19">
@@ -21,9 +21,7 @@
 
 <br>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=ABOUT%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="About Me"/>
-</p>
+## 👨‍💻 About Me
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=bharat19334&label=Profile%20Views&color=302b63&style=flat" alt="Profile Views" />
@@ -49,11 +47,9 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
   </picture>
 </p>
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=TECH%20STACK%20%26%20TOOLS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Tech Stack and Tools"/>
-</p>
+## 🛠️ Tech Stack & Tools
 
 <table align="center">
   <tr>
@@ -85,11 +81,9 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
   </tr>
 </table>
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=GITHUB%20STATISTICS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="GitHub Statistics"/>
-</p>
+## 📊 GitHub Statistics
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats-mocha-two-76.vercel.app/api?username=bharat19334&show_icons=true&count_private=true&hide_border=false&bg_color=0f0c29&title_color=a5b4fc&icon_color=818cf8&text_color=e2e8f0&border_color=302b63" alt="GitHub Statistics" />
@@ -104,11 +98,9 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
   <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharat19334&bg_color=0f0c29&color=a5b4fc&line=818cf8&point=ffffff&area=true&area_color=818cf8&hide_border=true&title_color=ffffff&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 </p>
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=LEETCODE%20STATISTICS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="LeetCode Statistics"/>
-</p>
+## 🏆 LeetCode Statistics
 
 <p align="center">
   <a href="https://leetcode.com/u/bharatgoswami19/">
@@ -116,11 +108,9 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
   </a>
 </p>
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=PROJECTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Projects"/>
-</p>
+## 🚀 Projects
 
 **💻 DSA & Algorithm Projects**
 
@@ -166,21 +156,17 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 | **[IPL Match Analysis](https://github.com/bharat19334/Data-Science-Projects/blob/main/IPL%20Match%20Analysis(2008-2026).ipynb)** | EDA on IPL matches and player performance. | `Python` `Pandas` `NumPy` `Matplotlib` |
 | **[Railway Delay Analysis](https://github.com/bharat19334/Data-Science-Projects/blob/main/Railway-delay-analysis.ipynb)** | Railway delay pattern analysis. | `Python` `Pandas` `NumPy` `Matplotlib` |
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=ACHIEVEMENTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Achievements"/>
-</p>
+## 🏆 Achievements
 
 - 📊 Built Data Analytics Projects
 - 💻 Active DSA Learner
 - 🚀 Building AI & Backend Projects
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=WHAT%20I%27M%20WORKING%20ON&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="What I'm Working On"/>
-</p>
+## 🚀 What I'm Working On
 
 - 🤖 Building AI & Machine Learning Projects
 - 📊 Performing Data Analytics on Real-World Datasets
@@ -189,11 +175,9 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 - ⚡ Learning FastAPI and Backend Development
 - 🗄️ Working with PostgreSQL Databases
 
-<br>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=55&section=header&text=CONNECT%20WITH%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Connect With Me"/>
-</p>
+## 📫 Connect With Me
 
 <p align="center">
   <a href="mailto:bharatgoswami49200619@gmail.com">
@@ -206,13 +190,11 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 
 <p align="center">📍 India</p>
 
-<br>
+---
 
 <div align="center">
 
 ### 💡 "Consistency Builds Excellence."
 🚀 Building intelligent systems through continuous learning and practical implementation.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer" width="100%" alt="footer"/>
 
 </div>
