@@ -1,224 +1,218 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:f12711,100:f5af19&height=190&section=header&text=Machine%20Learning&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=Notebooks%20%C2%B7%20Notes%20%C2%B7%20Experiments%20%E2%80%94%20one%20concept%20at%20a%20time&descAlignY=64&descSize=16" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=Bharat%20Goswami&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%2FML%20Developer%20%E2%80%A2%20Data%20Science%20Enthusiast%20%E2%80%A2%20Python%20Programmer&descAlignY=62&descSize=20" width="100%" alt="Bharat Goswami banner"/>
 
-<h3>📓 A hands-on ML notebook: concepts, code and experiments, documented in public</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/language-Python-f5af19?style=flat-square&logo=python&logoColor=white" alt="python"/>
-  <img src="https://img.shields.io/badge/library-scikit--learn-f12711?style=flat-square&logo=scikitlearn&logoColor=white" alt="sklearn"/>
-  <img src="https://img.shields.io/badge/env-Jupyter-orange?style=flat-square&logo=jupyter&logoColor=white" alt="jupyter"/>
-  <img src="https://img.shields.io/badge/mode-learning%20in%20public-2ea44f?style=flat-square" alt="mode"/>
-  <img src="https://img.shields.io/github/last-commit/bharat19334/machine-learning?style=flat-square&color=blueviolet" alt="last commit"/>
-</p>
-
-<p>
-  <a href="#-how-this-repo-works">How it works</a> ·
-  <a href="#-learning-map--progress">Learning map</a> ·
-  <a href="#-learning-log">Log</a> ·
-  <a href="#-mini-projects">Projects</a> ·
-  <a href="#-run-it-locally">Run locally</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/bharatgoswami19">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/bharat19334">
+    <img src="https://img.shields.io/badge/GitHub-bharat19334-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://leetcode.com/u/bharatgoswami19/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+  </a>
+  <a href="mailto:bharatgoswami49200619@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 </div>
 
-<br/>
+<br>
 
-> **Why this repo exists:** reading and watching feels like progress, but typing the code, breaking it and fixing it is where learning actually happens. So every concept I finish becomes a notebook here.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=ABOUT%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="About Me"/>
+</p>
 
-<br/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=bharat19334&label=Profile%20Views&color=0f2027&style=flat" alt="Profile Views" />
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Abharat19334">
+    <img src="https://img.shields.io/badge/Pull%20Requests-View-2c5364?logo=github" alt="Pull Requests" />
+  </a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Abharat19334">
+    <img src="https://img.shields.io/badge/Merged%20PRs-View-2ea44f?logo=github" alt="Merged PRs" />
+  </a>
+</p>
 
-## 🧭 How this repo works
+I am a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy building intelligent applications using Python and exploring technologies related to AI, Backend Development, Data Analytics, and Software Engineering.
 
-<table>
+My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, FastAPI, PostgreSQL,** and **Data Structures & Algorithms**. I believe in learning by building real-world projects and continuously improving my problem-solving skills.
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bharat19334/bharat19334/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bharat19334/bharat19334/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/bharat19334/bharat19334/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=TECH%20STACK%20%26%20TOOLS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Tech Stack and Tools"/>
+</p>
+
+<table align="center">
   <tr>
-    <td align="center" width="25%"><h3>1️⃣ Learn</h3><sub>Study one concept with pause-and-think breaks</sub></td>
-    <td align="center" width="25%"><h3>2️⃣ Code</h3><sub>Re-implement the idea without peeking</sub></td>
-    <td align="center" width="25%"><h3>3️⃣ Break</h3><sub>Change data, params, assumptions — see what fails</sub></td>
-    <td align="center" width="25%"><h3>4️⃣ Write</h3><sub>Add 3–5 lines of notes in my own words</sub></td>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,c,cpp,html,css&theme=dark" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI / ML &amp; Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=sklearn,anaconda&theme=dark" alt="AI ML and Data" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend &amp; Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,mysql,postgres&theme=dark" alt="Backend and Databases" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dev Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Dev Tools" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Apps, Automation &amp; Deployment</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
+      <img src="https://img.shields.io/badge/Neon-00E699?style=flat-square&logo=neon&logoColor=black" alt="Neon" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+    </td>
   </tr>
 </table>
 
-Every notebook follows the same skeleton so the repo stays easy to revisit:
+<br>
 
-```text
-📄 NN_Topic.ipynb
- ├── What problem does this solve?
- ├── Intuition (no formulas first)
- ├── Implementation (scratch → sklearn)
- ├── Where it fails / gotchas
- └── Key takeaways
-```
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=GITHUB%20STATISTICS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="GitHub Statistics"/>
+</p>
 
-<br/>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats-mocha-two-76.vercel.app/api?username=bharat19334&show_icons=true&count_private=true&hide_border=false&bg_color=0f2027&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&border_color=2c5364" alt="GitHub Statistics" />
+  <img width="48%" src="https://github-readme-stats-mocha-two-76.vercel.app/api/top-langs/?username=bharat19334&layout=compact&hide_border=false&bg_color=0f2027&title_color=38bdf8&text_color=e2e8f0&border_color=2c5364" alt="Most Used Languages" />
+</p>
 
-## 🗺️ Learning map & progress
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=bharat19334&hide_border=false&background=0f2027&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&currStreakNum=e2e8f0&sideLabels=e2e8f0&sideNums=e2e8f0&dates=94a3b8&stroke=2c5364&border=2c5364" alt="GitHub Streak" />
+</p>
 
-Tick boxes are updated as I complete each topic.
+<p align="center">
+  <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharat19334&bg_color=0f2027&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&title_color=ffffff&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+</p>
 
-<details open>
-<summary><b>📦 Module 1 — Foundations</b></summary>
+<br>
 
-- [ ] What is ML? AI vs ML vs DL
-- [ ] Types of ML: supervised, unsupervised, semi-supervised, reinforcement
-- [ ] Batch vs online learning, instance vs model based learning
-- [ ] Challenges in ML & ML development life cycle
-- [ ] Data gathering & working with CSV / JSON / SQL / APIs
-- [ ] Pandas deep dive & Exploratory Data Analysis (EDA)
-</details>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=LEETCODE%20STATISTICS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="LeetCode Statistics"/>
+</p>
 
-<details>
-<summary><b>🧹 Module 2 — Feature Engineering</b></summary>
+<p align="center">
+  <a href="https://leetcode.com/u/bharatgoswami19/">
+    <img src="https://leetcard.jacoblin.cool/bharatgoswami19?theme=dark&font=Baloo&ext=heatmap" width="60%"  alt="LeetCode Stats" />
+  </a>
+</p>
 
-- [ ] Standardization & Normalization
-- [ ] Encoding categorical data (Ordinal, One-Hot)
-- [ ] ColumnTransformer & sklearn Pipelines
-- [ ] Function, Power & Quantile transformers
-- [ ] Binning & Binarization
-- [ ] Missing values: CCA, mean/median, mode, KNN & Iterative imputer, missing indicator
-- [ ] Outliers: Z-score, IQR, percentile, winsorization
-- [ ] Feature construction & feature splitting
-- [ ] PCA (intuition → implementation)
-</details>
+<br>
 
-<details>
-<summary><b>📈 Module 3 — Regression</b></summary>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=PROJECTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Projects"/>
+</p>
 
-- [ ] Simple & Multiple Linear Regression
-- [ ] Gradient Descent: batch, stochastic, mini-batch
-- [ ] Polynomial Regression
-- [ ] Bias–variance trade-off
-- [ ] Regularization: Ridge, Lasso, ElasticNet
-</details>
+**💻 DSA & Algorithm Projects**
 
-<details>
-<summary><b>🎯 Module 4 — Classification</b></summary>
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[DeepAlgoMinds](https://github.com/bharat19334/DeepAlgoMinds)** | Algorithm-focused for learning and implementing Data Structures and Algorithms. | `Python` `DSA` `Algorithms` |
+| **[DSA Tutor](https://github.com/bharat19334/dsa-tutor)** | AI-powered DSA learning project designed to help users understand and practice Data Structures and Algorithms. | `Python` `AI` `DSA` |
+| **[Python DSA](https://github.com/bharat19334/Python-DSA)** | Pattern-wise Data Structures and Algorithms solutions with explanations. | `Python` `DSA` |
 
-- [ ] Logistic Regression (and the maths behind it)
-- [ ] Perceptron, Softmax regression
-- [ ] Confusion matrix, precision, recall, F1
-- [ ] Naive Bayes
-- [ ] K-Nearest Neighbors
-- [ ] Support Vector Machines
-</details>
+**🧠 NLP / AI Projects**
 
-<details>
-<summary><b>🌳 Module 5 — Trees & Ensembles</b></summary>
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[Named Entity Recognition with spaCy](https://github.com/bharat19334/Named-entity-recognition-spacy)** | NLP project that identifies and classifies entities such as PERSON, ORG, GPE, DATE, MONEY, PRODUCT, and LOC from text and news articles. | `Python` `spaCy` `NLP` `BeautifulSoup` `Requests` |
+| **[Hugging Face Fine-Tune Model](https://github.com/bharat19334/Hugging-Face-FineTune-Model)** | Fine-tuning a pre-trained Hugging Face model for a custom task. | `Python` `Hugging Face` `Transformers` `Fine-Tuning` |
+| **[RAG PDF + Pinecone + GPT-2](https://github.com/bharat19334/rag-pdf-pinecone-gpt2)** | Retrieval-Augmented Generation system that retrieves information from PDF documents and generates answers using an LLM. | `Python` `RAG` `Pinecone` `GPT-2` |
 
-- [ ] Decision Trees (entropy, Gini, information gain)
-- [ ] Bagging & Random Forest
-- [ ] Boosting: AdaBoost, Gradient Boosting, XGBoost
-- [ ] Voting & Stacking
-</details>
+**⚡ Backend / API Development**
 
-<details>
-<summary><b>🔍 Module 6 — Unsupervised Learning</b></summary>
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[FastAPI URL Shortener API](https://github.com/bharat19334/FastAPI_URL_Shortener_API)** | REST API for creating and managing shortened URLs using FastAPI. | `Python` `FastAPI` `REST API` |
+| **[LeetCode Tracker Automation](https://github.com/bharat19334/leetcode-tracker-automation)** | Automation system that tracks LeetCode progress and supports spaced revision of solved problems. | `n8n` `GraphQL API` `JavaScript` `Google Sheets API` |
 
-- [ ] K-Means clustering & elbow method
-- [ ] Hierarchical clustering
-- [ ] DBSCAN
-</details>
+**🩺 Healthcare AI**
 
-<details>
-<summary><b>🚢 Module 7 — Evaluation, Tuning & Deployment</b></summary>
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[COPD_CARE_AI](https://github.com/bharat19334/COPD_CARE_AI)** | AI-driven care assistant for COPD patients. | `Python` `AI/ML` |
+| **[COPD Health ChatBot](https://github.com/bharat19334/COPD_Healt_ChatBot)** | AI chatbot for COPD-related health information. | `Python` `FastAPI` `Streamlit` `Scikit-learn` |
 
-- [ ] Cross-validation
-- [ ] GridSearchCV & RandomizedSearchCV
-- [ ] Saving models (pickle / joblib)
-- [ ] Wrapping a model in a small web app / API
-</details>
+**🎓 EdTech / AI Applications**
 
-<br/>
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[AI Viva Quiz Platform](https://github.com/bharat19334/Ai-Viva-Quiz-platform)** | AI platform for viva-style quizzes. | `Python` `AI/ML` |
 
-## 📅 Learning log
+**📊 Data Analytics**
 
-| # | Date | Topic | Notebook | Status |
-|:-:|:----:|-------|:--------:|:------:|
-| 01 | — | *Introduction to ML* | [Open](#) | ⬜ |
-| 02 | — | *Types of ML* | [Open](#) | ⬜ |
-| 03 | — | *Your next topic* | [Open](#) | ⬜ |
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[Web Scraping Project](https://github.com/bharat19334/Data-Science-Projects/tree/main/Web%20Scraping/Books%20to%20Scrape)** | Automated web scraping pipeline. | `Python` `BeautifulSoup` `Requests` |
+| **[IPL Match Analysis](https://github.com/bharat19334/Data-Science-Projects/blob/main/IPL%20Match%20Analysis(2008-2026).ipynb)** | EDA on IPL matches and player performance. | `Python` `Pandas` `NumPy` `Matplotlib` |
+| **[Railway Delay Analysis](https://github.com/bharat19334/Data-Science-Projects/blob/main/Railway-delay-analysis.ipynb)** | Railway delay pattern analysis. | `Python` `Pandas` `NumPy` `Matplotlib` |
 
-<sub>Add one row per session. Even a 20-minute session counts — consistency beats intensity.</sub>
+<br>
 
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=ACHIEVEMENTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Achievements"/>
+</p>
 
-## 🧪 Mini projects
+- 📊 Built Data Analytics Projects
+- 💻 Active DSA Learner
+- 🚀 Building AI & Backend Projects
 
-| Project | What it does | Stack | Link |
-|---------|--------------|-------|:----:|
-| *House price predictor* | Regression pipeline with feature engineering | pandas, sklearn | 🔜 |
-| *Spam / sentiment classifier* | Text classification baseline | sklearn | 🔜 |
-| *Customer segmentation* | Clustering on real-world style data | K-Means, PCA | 🔜 |
+<br>
 
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=WHAT%20I%27M%20WORKING%20ON&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="What I'm Working On"/>
+</p>
 
-## 🗂️ Repo layout
+- 🤖 Building AI & Machine Learning Projects
+- 📊 Performing Data Analytics on Real-World Datasets
+- 🌐 Developing Web Scraping Applications
+- 💻 Practicing Data Structures & Algorithms
+- ⚡ Learning FastAPI and Backend Development
+- 🗄️ Working with PostgreSQL Databases
 
-```text
-.
-├── 01-foundations/
-├── 02-feature-engineering/
-├── 03-regression/
-├── 04-classification/
-├── 05-trees-and-ensembles/
-├── 06-unsupervised/
-├── 07-evaluation-and-deployment/
-├── projects/
-├── datasets/              # small CSVs or download links
-├── cheatsheets/           # one-page summaries
-└── requirements.txt
-```
+<br>
 
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=CONNECT%20WITH%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Connect With Me"/>
+</p>
 
-## ⚡ Run it locally
+<p align="center">
+  <a href="mailto:bharatgoswami49200619@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bharatgoswami49200619%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bharatgoswami19">
+    <img src="https://img.shields.io/badge/LinkedIn-bharatgoswami19-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
-```bash
-git clone https://github.com/bharat19334/machine-learning.git
-cd machine-learning
+<p align="center">📍 India</p>
 
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-# source .venv/bin/activate     # macOS / Linux
-
-pip install -r requirements.txt
-jupyter notebook
-```
-
-<details>
-<summary>📦 <code>requirements.txt</code> starter</summary>
-
-```text
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-xgboost
-jupyter
-```
-</details>
-
-<br/>
-
-## 📚 References
-
-- *Hands-On Machine Learning* by Aurélien Géron, for deeper reading
-- [scikit-learn docs](https://scikit-learn.org) and [Kaggle](https://www.kaggle.com), for reference and datasets
-
-<br/>
+<br>
 
 <div align="center">
 
-### 📫 Let's connect
+### 💡 "Consistency Builds Excellence."
+🚀 Building intelligent systems through continuous learning and practical implementation.
 
-<a href="https://github.com/bharat19334"><img src="https://img.shields.io/badge/GitHub-bharat19334-24292e?style=flat-square&logo=github" alt="github"/></a>
-<a href="https://www.linkedin.com/in/bharatgoswami19"><img src="https://img.shields.io/badge/LinkedIn-bharatgoswami19-0a66c2?style=flat-square&logo=linkedin" alt="linkedin"/></a>
-
-<br/><br/>
-
-<sub>If something here helped you, a ⭐ keeps me motivated to keep shipping notebooks.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:f5af19,100:f12711&height=60&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=130&section=footer" width="100%" alt="footer"/>
 
 </div>
