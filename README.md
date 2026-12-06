@@ -25,7 +25,7 @@
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=ABOUT%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="About Me"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=ABOUT+ME" alt="About Me"/>
 </p>
 
 <p>
@@ -55,7 +55,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=TECH%20STACK%20%26%20TOOLS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Tech Stack and Tools"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=TECH+STACK+%26+TOOLS" alt="Tech Stack and Tools"/>
 </p>
 
 <table align="center">
@@ -91,7 +91,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=GITHUB%20STATISTICS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="GitHub Statistics"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=GITHUB+STATISTICS" alt="GitHub Statistics"/>
 </p>
 
 <p align="center">
@@ -110,7 +110,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=LEETCODE%20STATISTICS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="LeetCode Statistics"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=LEETCODE+STATISTICS" alt="LeetCode Statistics"/>
 </p>
 
 <p align="center">
@@ -122,7 +122,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=PROJECTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Projects"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=PROJECTS" alt="Projects"/>
 </p>
 
 **💻 DSA & Algorithm Projects**
@@ -172,7 +172,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=ACHIEVEMENTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Achievements"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=ACHIEVEMENTS" alt="Achievements"/>
 </p>
 
 - 📊 Built Data Analytics Projects
@@ -182,7 +182,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=WHAT%20I%27M%20WORKING%20ON&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="What I'm Working On"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=WHAT+I%27M+WORKING+ON" alt="What I'm Working On"/>
 </p>
 
 - 🤖 Building AI & Machine Learning Projects
@@ -195,7 +195,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=55&section=header&text=CONNECT%20WITH%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%" alt="Connect With Me"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=CONNECT+WITH+ME" alt="Connect With Me"/>
 </p>
 
 <p align="center">
