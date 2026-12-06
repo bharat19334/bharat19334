@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:1e293b,50:b45309,100:f59e0b&height=230&section=header&text=Bharat%20Goswami&fontSize=44&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=AI%2FML%20Developer%20%7C%20Data%20Analytics%20%7C%20Software%20Engineering&descAlignY=62&descSize=15" width="100%" alt="Bharat Goswami"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:312e81,50:6366f1,100:a78bfa&height=280&text=Bharat%20Goswami&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=AI%2FML%20Developer%20%7C%20Data%20Science%20%7C%20Python&descAlignY=60&descSize=15" width="100%" alt="Bharat Goswami"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=FBBF24&center=true&vCenter=true&width=620&height=40&lines=B.Tech+CSE+%7C+AI+%26+Machine+Learning;Turning+Data+Into+Intelligent+Systems;Consistency+Builds+Excellence" alt="Typing line"/>
 
