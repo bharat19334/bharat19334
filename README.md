@@ -1,7 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:312e81,50:4f46e5,100:8b5cf6&height=230&section=header&text=Bharat%20Goswami&fontSize=44&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=AI%2FML%20Developer%20%7C%20Data%20Science%20Enthusiast%20%7C%20Python%20Programmer&descAlignY=62&descSize=15" width="100%" alt="Bharat Goswami"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A5B4FC&center=true&vCenter=true&width=620&height=40&lines=Aspiring+AI%2FML+Engineer;Building+Intelligent+Applications;Learning+by+Building+Real-World+Projects" alt="Typing line"/>
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0f766e,50:10b981,100:34d399&height=230&section=header&text=Bharat%20Goswami&fontSize=44&fontColor=ffffff&fontAlignY=42&animation=scaleIn&desc=AI%2FML%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Python%20%E2%80%A2%20Backend&descAlignY=62&descSize=15" width="100%" alt="Bharat Goswami"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bharatgoswami19">
