@@ -1,4 +1,6 @@
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Bharat%20Goswami&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%" alt="Bharat Goswami banner"/>
   
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=48&duration=2500&pause=1000&color=2F81F7&center=true&vCenter=true&width=850&height=100&lines=BHARAT+GOSWAMI;AI%2FML+DEVELOPER;DATA+SCIENCE+ENTHUSIAST;PYTHON+PROGRAMMER" alt="Typing SVG" />
