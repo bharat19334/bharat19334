@@ -172,16 +172,6 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=ACHIEVEMENTS" alt="Achievements"/>
-</p>
-
-- 📊 Built Data Analytics Projects
-- 💻 Active DSA Learner
-- 🚀 Building AI & Backend Projects
-
-<br>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=WHAT+I%27M+WORKING+ON" alt="What I'm Working On"/>
 </p>
 
