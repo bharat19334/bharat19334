@@ -15,9 +15,9 @@
   <a href="https://leetcode.com/u/bharatgoswami19/">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
   </a>
-  <a href="bharatgoswami49200619@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bharatgoswami49200619@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 </p>
 
 </div>
@@ -189,9 +189,9 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 </p>
 
 <p align="center">
-  <a href="bharatgoswami49200619@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bharatgoswami49200619%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bharatgoswami49200619@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
   <a href="https://www.linkedin.com/in/bharatgoswami19">
     <img src="https://img.shields.io/badge/LinkedIn-bharatgoswami19-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
