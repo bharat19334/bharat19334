@@ -18,8 +18,7 @@
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bharatgoswami49200619@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="60" alt="coding" />
+  </a>
 
 </p>
 
@@ -44,6 +43,10 @@
 I am a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy building intelligent applications using Python and exploring technologies related to AI, Backend Development, Data Analytics, and Software Engineering.
 
 My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, FastAPI, PostgreSQL,** and **Data Structures & Algorithms**. I believe in learning by building real-world projects and continuously improving my problem-solving skills.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="260" alt="coding" />
+</p>
 
 <br>
 
