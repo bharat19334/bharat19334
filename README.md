@@ -1,3 +1,4 @@
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=blur&color=0:1e3a8a,50:7c3aed,100:0ea5e9&height=260&text=Bharat%20Goswami&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%2FML%20Developer%20%7C%20Backend%20%7C%20Data%20Analytics&descAlignY=62&descSize=17" width="100%" alt="Bharat Goswami"/>
 
