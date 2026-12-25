@@ -116,18 +116,6 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=LEETCODE+STATISTICS" alt="LeetCode Statistics"/>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/bharatgoswami19/">
-    <img src="https://leetcard.jacoblin.cool/bharatgoswami19?theme=dark&font=Baloo&ext=heatmap" width="60%"  alt="LeetCode Stats" />
-  </a>
-</p>
-
-<br>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1500&repeat=false&letterSpacing=3px&color=0EA5E9&center=true&vCenter=true&width=700&height=60&lines=PROJECTS" alt="Projects"/>
 </p>
 
