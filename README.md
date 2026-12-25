@@ -19,6 +19,8 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bharatgoswami49200619@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="60" alt="coding" />
+
 </p>
 
 </div>
