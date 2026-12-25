@@ -110,7 +110,7 @@ My current learning journey focuses on **Deep Learning, AI Agents, MCP Servers, 
 </p>
 
 <p align="center">
-  <img width="97%" src="https://github-readme-activity-graph.ashutoshdwivedi0710.workers.dev/graphusername=bharat19334&bg_color=0f2027&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&title_color=ffffff&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img width="97%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bharat19334&bg_color=0f2027&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&title_color=ffffff&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 </p>
 
 <br>
